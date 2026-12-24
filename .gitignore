@@ -1,0 +1,3 @@
+ayarlar.php
+uploads/*
+!uploads/.htaccess
